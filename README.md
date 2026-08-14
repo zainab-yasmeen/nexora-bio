@@ -1,4 +1,3 @@
-# nexora-bio
 # NEXORA BIO
 
 NEXORA BIO is a premium, animation-driven biotechnology landing page created for the Creative Frontend Developer assignment.
