@@ -1,11 +1,41 @@
 document.addEventListener("DOMContentLoaded", () => {
     gsap.registerPlugin(ScrollTrigger);
 
+    const header = document.querySelector("header");
+    const desktopLinks = document.querySelectorAll("header nav a");
     const mobileMenuButton = document.getElementById("mobile-menu-button");
     const mobileMenu = document.getElementById("mobile-menu");
     const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
 
     let menuOpen = false;
+
+    function updateHeader() {
+        const scrolled = window.scrollY > 50;
+
+        gsap.to(header, {
+            backgroundColor: scrolled ? "#050505" : "transparent",
+            borderBottom: scrolled
+                ? "1px solid rgba(255,255,255,0.08)"
+                : "1px solid transparent",
+            duration: 0.3,
+            ease: "power2.out"
+        });
+
+        desktopLinks.forEach((link) => {
+            if (link.href.includes("#hero")) return;
+
+            gsap.to(link, {
+                color: scrolled
+                    ? "rgba(255,255,255,0.8)"
+                    : "rgba(255,255,255,0.5)",
+                duration: 0.3,
+                ease: "power2.out"
+            });
+        });
+    }
+
+    updateHeader();
+    window.addEventListener("scroll", updateHeader);
 
     const menuTimeline = gsap.timeline({ paused: true });
 
@@ -156,16 +186,13 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    const statistics = document.querySelectorAll("#impact strong");
-
-    statistics.forEach((stat) => {
+    document.querySelectorAll("#impact strong").forEach((stat) => {
         const original = stat.textContent.trim();
         const number = parseFloat(original.replace(/[^\d.]/g, ""));
 
         if (isNaN(number)) return;
 
         const suffix = original.replace(/[\d.]/g, "");
-
         const counter = { value: 0 };
 
         gsap.to(counter, {
@@ -223,37 +250,30 @@ document.addEventListener("DOMContentLoaded", () => {
             button.classList.toggle("bg-lime-400", active);
             button.classList.toggle("text-black", active);
             button.classList.toggle("border-lime-400/40", active);
-
             button.classList.toggle("bg-white/5", !active);
             button.classList.toggle("text-white", !active);
             button.classList.toggle("border-white/15", !active);
         });
 
-        gsap.to(
-            [biologyCategory, biologyName, biologyDetail],
-            {
-                opacity: 0,
-                y: 10,
-                duration: 0.2,
-                stagger: 0.03,
-                onComplete: () => {
-                    biologyCategory.textContent = data.category;
-                    biologyName.textContent = data.name;
-                    biologyDetail.textContent = data.detail;
+        gsap.to([biologyCategory, biologyName, biologyDetail], {
+            opacity: 0,
+            y: 10,
+            duration: 0.2,
+            stagger: 0.03,
+            onComplete: () => {
+                biologyCategory.textContent = data.category;
+                biologyName.textContent = data.name;
+                biologyDetail.textContent = data.detail;
 
-                    gsap.to(
-                        [biologyCategory, biologyName, biologyDetail],
-                        {
-                            opacity: 1,
-                            y: 0,
-                            duration: 0.4,
-                            stagger: 0.05,
-                            ease: "power2.out"
-                        }
-                    );
-                }
+                gsap.to([biologyCategory, biologyName, biologyDetail], {
+                    opacity: 1,
+                    y: 0,
+                    duration: 0.4,
+                    stagger: 0.05,
+                    ease: "power2.out"
+                });
             }
-        );
+        });
 
         gsap.fromTo(
             biologyCenter,
@@ -300,15 +320,6 @@ document.addEventListener("DOMContentLoaded", () => {
             target.scrollIntoView({
                 behavior: "smooth",
                 block: "start"
-            });
-        });
-    });
-
-    document.querySelectorAll("a, button").forEach((element) => {
-        element.addEventListener("mouseenter", () => {
-            gsap.to(element, {
-                duration: 0.2,
-                ease: "power2.out"
             });
         });
     });
