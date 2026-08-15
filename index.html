@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta
@@ -25,6 +26,7 @@
 
 <body class="bg-[#050505] text-white font-[DM_Sans] overflow-x-hidden">
 
+    <!-- HEADER -->
     <header class="fixed top-0 left-0 w-full z-50">
 
         <nav
@@ -93,6 +95,8 @@
 
     </header>
 
+
+    <!-- MOBILE MENU -->
     <div
         id="mobile-menu"
         class="fixed inset-0 z-[60] bg-[#050505] opacity-0 pointer-events-none md:hidden"
@@ -155,8 +159,11 @@
 
     </div>
 
+
     <main>
 
+
+        <!-- HERO -->
         <section
             id="hero"
             class="relative min-h-screen flex items-center overflow-hidden border-b border-white/10"
@@ -180,13 +187,15 @@
                 class="relative z-10 max-w-[1440px] mx-auto w-full px-6 lg:px-10 pt-32 pb-20 grid lg:grid-cols-[1.15fr_0.85fr] gap-12 items-center"
             >
 
-                <div>
+                <div class="hero-content">
 
                     <div class="flex items-center gap-3 mb-8">
 
                         <span class="w-8 h-px bg-lime-400"></span>
 
-                        <span class="text-xs uppercase tracking-[0.3em] text-lime-400">
+                        <span
+                            class="text-xs uppercase tracking-[0.3em] text-lime-400"
+                        >
                             Synthetic Biology
                         </span>
 
@@ -208,6 +217,7 @@
                         <span class="block text-lime-400">
                             of life.
                         </span>
+
                     </h1>
 
                     <p
@@ -231,6 +241,7 @@
                             >
                                 ↗
                             </span>
+
                         </a>
 
                         <a
@@ -244,6 +255,8 @@
 
                 </div>
 
+
+                <!-- HERO MOLECULAR VISUAL -->
                 <div
                     class="relative h-[420px] md:h-[550px] flex items-center justify-center"
                 >
@@ -262,10 +275,15 @@
                     >
 
                         <div class="absolute left-1/2 top-1/2 w-40 md:w-56 h-px bg-lime-400/30 origin-left"></div>
+
                         <div class="absolute left-1/2 top-1/2 w-40 md:w-56 h-px bg-lime-400/30 origin-left rotate-60"></div>
+
                         <div class="absolute left-1/2 top-1/2 w-40 md:w-56 h-px bg-lime-400/30 origin-left rotate-120"></div>
+
                         <div class="absolute left-1/2 top-1/2 w-40 md:w-56 h-px bg-lime-400/30 origin-left rotate-180"></div>
+
                         <div class="absolute left-1/2 top-1/2 w-40 md:w-56 h-px bg-lime-400/30 origin-left rotate-240"></div>
+
                         <div class="absolute left-1/2 top-1/2 w-40 md:w-56 h-px bg-lime-400/30 origin-left rotate-300"></div>
 
                         <div
@@ -273,13 +291,19 @@
                         ></div>
 
                         <div class="molecular-node absolute left-1/2 top-0 -translate-x-1/2 w-4 h-4 rounded-full bg-lime-400"></div>
+
                         <div class="molecular-node absolute right-0 top-1/4 w-4 h-4 rounded-full bg-white"></div>
+
                         <div class="molecular-node absolute right-0 bottom-1/4 w-4 h-4 rounded-full bg-lime-400"></div>
+
                         <div class="molecular-node absolute left-1/2 bottom-0 -translate-x-1/2 w-4 h-4 rounded-full bg-white"></div>
+
                         <div class="molecular-node absolute left-0 bottom-1/4 w-4 h-4 rounded-full bg-lime-400"></div>
+
                         <div class="molecular-node absolute left-0 top-1/4 w-4 h-4 rounded-full bg-white"></div>
 
                     </div>
+
 
                     <div
                         class="absolute bottom-0 right-0 w-52 rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-xl p-5"
@@ -287,7 +311,9 @@
 
                         <div class="flex items-center justify-between">
 
-                            <span class="text-[10px] uppercase tracking-[0.2em] text-white/40">
+                            <span
+                                class="text-[10px] uppercase tracking-[0.2em] text-white/40"
+                            >
                                 System
                             </span>
 
@@ -323,6 +349,8 @@
 
         </section>
 
+
+        <!-- INNOVATION -->
         <section
             id="innovation"
             class="relative bg-[#eef0e8] text-[#0a0a0a] py-28 md:py-40"
@@ -334,7 +362,7 @@
 
                     <div>
 
-                        <p class="text-sm md:text-base uppercase tracking-[0.25em] text-black/70 font-medium">
+                        <p class="text-xs uppercase tracking-[0.3em] text-black/40">
                             01 — Innovation
                         </p>
 
@@ -343,17 +371,17 @@
                     <div>
 
                         <h2
-                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em]"
+                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em] font-semibold"
                         >
                             Biology is programmable.
 
-                            <span class="text-black/30">
+                            <span class="text-black/40">
                                 We're learning its language.
                             </span>
                         </h2>
 
                         <p
-                            class="mt-10 max-w-xl text-black/55 leading-relaxed"
+                            class="mt-10 max-w-xl text-black/60 leading-relaxed"
                         >
                             Nexora Bio explores the intersection of biology,
                             computation and engineering to develop new
@@ -364,6 +392,7 @@
 
                 </div>
 
+
                 <div
                     class="mt-24 grid md:grid-cols-3 border-t border-black/15"
                 >
@@ -372,41 +401,49 @@
 
                         <span class="text-sm text-black/40">01</span>
 
-                        <h3 class="font-[Space_Grotesk] text-3xl mt-16">
+                        <h3
+                            class="font-[Space_Grotesk] text-3xl mt-16 font-semibold"
+                        >
                             Computational Biology
                         </h3>
 
-                        <p class="mt-5 text-black/50 leading-relaxed">
+                        <p class="mt-5 text-black/60 leading-relaxed">
                             Using computational methods to understand
                             complex biological systems.
                         </p>
 
                     </article>
 
+
                     <article class="group py-10 md:px-10 md:border-r border-black/15">
 
                         <span class="text-sm text-black/40">02</span>
 
-                        <h3 class="font-[Space_Grotesk] text-3xl mt-16">
+                        <h3
+                            class="font-[Space_Grotesk] text-3xl mt-16 font-semibold"
+                        >
                             Synthetic Biology
                         </h3>
 
-                        <p class="mt-5 text-black/50 leading-relaxed">
+                        <p class="mt-5 text-black/60 leading-relaxed">
                             Designing biological systems with new
                             and useful capabilities.
                         </p>
 
                     </article>
 
+
                     <article class="group py-10 md:pl-10">
 
                         <span class="text-sm text-black/40">03</span>
 
-                        <h3 class="font-[Space_Grotesk] text-3xl mt-16">
+                        <h3
+                            class="font-[Space_Grotesk] text-3xl mt-16 font-semibold"
+                        >
                             Intelligent Discovery
                         </h3>
 
-                        <p class="mt-5 text-black/50 leading-relaxed">
+                        <p class="mt-5 text-black/60 leading-relaxed">
                             Combining biological research with
                             intelligent computational systems.
                         </p>
@@ -419,6 +456,8 @@
 
         </section>
 
+
+        <!-- RESEARCH -->
         <section
             id="research"
             class="bg-[#050505] py-28 md:py-40"
@@ -430,7 +469,7 @@
 
                     <div>
 
-                        <p class="text-sm md:text-base uppercase tracking-[0.25em] text-white/70 font-medium">
+                        <p class="text-xs uppercase tracking-[0.3em] text-white/30">
                             02 — Research
                         </p>
 
@@ -439,7 +478,7 @@
                     <div>
 
                         <h2
-                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em]"
+                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em] font-semibold"
                         >
                             From molecules
 
@@ -452,6 +491,7 @@
 
                 </div>
 
+
                 <div class="mt-24">
 
                     <div class="border-t border-white/10">
@@ -460,7 +500,7 @@
 
                             <span class="text-white/30">01</span>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl font-semibold">
                                 Discover
                             </h3>
 
@@ -471,11 +511,12 @@
 
                         </article>
 
+
                         <article class="group grid md:grid-cols-[100px_1fr_1fr] gap-8 py-10 border-b border-white/10 hover:bg-white/[0.025] px-4 transition duration-500">
 
                             <span class="text-white/30">02</span>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl font-semibold">
                                 Design
                             </h3>
 
@@ -486,11 +527,12 @@
 
                         </article>
 
+
                         <article class="group grid md:grid-cols-[100px_1fr_1fr] gap-8 py-10 border-b border-white/10 hover:bg-white/[0.025] px-4 transition duration-500">
 
                             <span class="text-white/30">03</span>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl font-semibold">
                                 Engineer
                             </h3>
 
@@ -501,11 +543,12 @@
 
                         </article>
 
+
                         <article class="group grid md:grid-cols-[100px_1fr_1fr] gap-8 py-10 border-b border-white/10 hover:bg-white/[0.025] px-4 transition duration-500">
 
                             <span class="text-white/30">04</span>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl font-semibold">
                                 Validate
                             </h3>
 
@@ -516,11 +559,12 @@
 
                         </article>
 
+
                         <article class="group grid md:grid-cols-[100px_1fr_1fr] gap-8 py-10 border-b border-white/10 hover:bg-white/[0.025] px-4 transition duration-500">
 
                             <span class="text-white/30">05</span>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl md:text-5xl font-semibold">
                                 Scale
                             </h3>
 
@@ -539,6 +583,8 @@
 
         </section>
 
+
+        <!-- CAPABILITIES -->
         <section
             id="capabilities"
             class="bg-[#dce2d5] text-black py-28 md:py-40"
@@ -550,30 +596,33 @@
 
                     <div>
 
-                        <p class="text-sm md:text-base uppercase tracking-[0.25em] text-black/70 font-medium">
+                        <p class="text-xs uppercase tracking-[0.3em] text-black/40">
                             03 — Capabilities
                         </p>
 
                         <h2
-                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em] mt-8"
+                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em] mt-8 font-semibold"
                         >
                             Tools for
                             <br>
                             biological
-                            <span class="text-black/30">
+
+                            <span class="text-black/35">
                                 discovery.
                             </span>
+
                         </h2>
 
                     </div>
 
-                    <p class="max-w-sm text-black/50 leading-relaxed">
+                    <p class="max-w-sm text-black/60 leading-relaxed">
                         A multidisciplinary approach connecting
                         biological research, computation and
                         engineering.
                     </p>
 
                 </div>
+
 
                 <div
                     class="grid md:grid-cols-2 lg:grid-cols-3 mt-24 border-t border-black/15"
@@ -585,11 +634,11 @@
 
                         <div>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl font-semibold">
                                 Genomic Engineering
                             </h3>
 
-                            <p class="mt-4 text-black/50">
+                            <p class="mt-4 text-black/60">
                                 Exploring and engineering
                                 biological information.
                             </p>
@@ -598,17 +647,18 @@
 
                     </article>
 
+
                     <article class="group p-8 border-b lg:border-r border-black/15 min-h-[280px] flex flex-col justify-between">
 
                         <span class="text-sm text-black/40">02</span>
 
                         <div>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl font-semibold">
                                 AI-Assisted Discovery
                             </h3>
 
-                            <p class="mt-4 text-black/50">
+                            <p class="mt-4 text-black/60">
                                 Applying intelligent computational
                                 systems to biological research.
                             </p>
@@ -617,17 +667,18 @@
 
                     </article>
 
+
                     <article class="group p-8 border-b md:border-r lg:border-r-0 border-black/15 min-h-[280px] flex flex-col justify-between">
 
                         <span class="text-sm text-black/40">03</span>
 
                         <div>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl font-semibold">
                                 Data Intelligence
                             </h3>
 
-                            <p class="mt-4 text-black/50">
+                            <p class="mt-4 text-black/60">
                                 Turning complex biological data
                                 into actionable insights.
                             </p>
@@ -636,17 +687,18 @@
 
                     </article>
 
+
                     <article class="group p-8 border-b md:border-r border-black/15 min-h-[280px] flex flex-col justify-between">
 
                         <span class="text-sm text-black/40">04</span>
 
                         <div>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl font-semibold">
                                 Bioprocess Engineering
                             </h3>
 
-                            <p class="mt-4 text-black/50">
+                            <p class="mt-4 text-black/60">
                                 Designing systems for efficient
                                 biological production.
                             </p>
@@ -655,17 +707,18 @@
 
                     </article>
 
+
                     <article class="group p-8 border-b lg:border-r border-black/15 min-h-[280px] flex flex-col justify-between">
 
                         <span class="text-sm text-black/40">05</span>
 
                         <div>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl font-semibold">
                                 Molecular Research
                             </h3>
 
-                            <p class="mt-4 text-black/50">
+                            <p class="mt-4 text-black/60">
                                 Investigating biological
                                 interactions at molecular scales.
                             </p>
@@ -674,17 +727,18 @@
 
                     </article>
 
+
                     <article class="group p-8 border-b border-black/15 min-h-[280px] flex flex-col justify-between">
 
                         <span class="text-sm text-black/40">06</span>
 
                         <div>
 
-                            <h3 class="font-[Space_Grotesk] text-3xl">
+                            <h3 class="font-[Space_Grotesk] text-3xl font-semibold">
                                 Systems Biology
                             </h3>
 
-                            <p class="mt-4 text-black/50">
+                            <p class="mt-4 text-black/60">
                                 Understanding biological systems
                                 as interconnected networks.
                             </p>
@@ -699,6 +753,8 @@
 
         </section>
 
+
+        <!-- IMPACT -->
         <section
             id="impact"
             class="bg-[#050505] py-28 md:py-40"
@@ -706,12 +762,12 @@
 
             <div class="max-w-[1440px] mx-auto px-6 lg:px-10">
 
-                <p class="text-sm md:text-base uppercase tracking-[0.25em] text-white/70 font-medium">
+                <p class="text-xs uppercase tracking-[0.3em] text-white/30">
                     04 — Impact
                 </p>
 
                 <h2
-                    class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl max-w-5xl leading-[0.9] tracking-[-0.05em] mt-8"
+                    class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl max-w-5xl leading-[0.9] tracking-[-0.05em] mt-8 font-semibold"
                 >
                     Turning biological
                     possibilities
@@ -719,7 +775,9 @@
                     <span class="text-white/30">
                         into impact.
                     </span>
+
                 </h2>
+
 
                 <div
                     class="grid grid-cols-2 lg:grid-cols-4 mt-24 border-t border-white/10"
@@ -727,7 +785,7 @@
 
                     <div class="py-10 lg:pr-8 lg:border-r border-white/10">
 
-                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl text-lime-400">
+                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl text-lime-400 font-semibold">
                             10+
                         </strong>
 
@@ -737,9 +795,10 @@
 
                     </div>
 
+
                     <div class="py-10 lg:px-8 lg:border-r border-white/10">
 
-                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl">
+                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl font-semibold">
                             42M+
                         </strong>
 
@@ -749,9 +808,10 @@
 
                     </div>
 
+
                     <div class="py-10 lg:px-8 lg:border-r border-white/10">
 
-                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl">
+                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl font-semibold">
                             18
                         </strong>
 
@@ -761,9 +821,10 @@
 
                     </div>
 
+
                     <div class="py-10 lg:pl-8">
 
-                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl">
+                        <strong class="font-[Space_Grotesk] text-5xl md:text-7xl font-semibold">
                             97%
                         </strong>
 
@@ -779,9 +840,11 @@
 
         </section>
 
+
+        <!-- EXPLORE BIOLOGY -->
         <section
             id="science"
-            class="bg-[#111510] py-28 md:py-40 overflow-hidden"
+            class="bg-[#0b100d] py-28 md:py-40 overflow-hidden"
         >
 
             <div class="max-w-[1440px] mx-auto px-6 lg:px-10">
@@ -795,41 +858,43 @@
                         </p>
 
                         <h2
-                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em] mt-8"
+                            class="font-[Space_Grotesk] text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-[-0.05em] mt-8 font-semibold"
                         >
                             See biology
 
                             <span class="text-white/30">
                                 differently.
                             </span>
+
                         </h2>
 
-                        <p class="mt-8 max-w-lg text-white/40 leading-relaxed">
+                        <p class="mt-8 max-w-lg text-white/50 leading-relaxed">
                             Explore the relationship between biological
                             information, genes, proteins and cells.
                         </p>
 
+
                         <div
-                            class="mt-12 max-w-lg border-l border-lime-400/40 pl-6"
+                            class="mt-12 max-w-lg border-l-2 border-lime-400 pl-6"
                         >
 
                             <p
                                 id="biology-category"
-                                class="text-xs uppercase tracking-[0.25em] text-lime-400"
+                                class="text-xs uppercase tracking-[0.25em] text-lime-400 font-bold"
                             >
                                 Information
                             </p>
 
                             <h3
                                 id="biology-name"
-                                class="font-[Space_Grotesk] text-3xl md:text-4xl mt-3"
+                                class="font-[Space_Grotesk] text-3xl md:text-4xl mt-3 font-bold text-white"
                             >
                                 DNA
                             </h3>
 
                             <p
                                 id="biology-detail"
-                                class="text-white/40 leading-relaxed mt-4"
+                                class="text-white/70 leading-relaxed mt-4"
                             >
                                 DNA stores the biological information that
                                 helps living systems develop, function and reproduce.
@@ -839,90 +904,117 @@
 
                     </div>
 
+
+                    <!-- BIOLOGY VISUAL -->
                     <div
-                        class="relative h-[500px] flex items-center justify-center"
+                        class="relative h-[560px] flex items-center justify-center"
                     >
 
                         <div
-                            class="absolute w-80 h-80 md:w-[420px] md:h-[420px] rounded-full border border-lime-400/20"
+                            class="absolute w-80 h-80 md:w-[460px] md:h-[460px] rounded-full border-2 border-lime-400/50 shadow-[0_0_100px_rgba(163,230,53,0.12)]"
                         ></div>
 
                         <div
-                            class="absolute w-56 h-56 md:w-72 md:h-72 rounded-full border border-white/10"
+                            class="absolute w-56 h-56 md:w-80 md:h-80 rounded-full border border-white/30"
                         ></div>
 
                         <div
                             id="biology-orbit"
-                            class="absolute w-64 h-64 md:w-80 md:h-80 rounded-full border border-dashed border-lime-400/10"
+                            class="absolute w-64 h-64 md:w-96 md:h-96 rounded-full border border-dashed border-lime-400/40"
                         ></div>
+
 
                         <div
                             id="biology-center"
-                            class="absolute z-0 w-20 h-20 rounded-full bg-lime-400/10 border border-lime-400/30 flex items-center justify-center"
+                            class="absolute z-0 w-28 h-28 rounded-full bg-lime-400/20 border-2 border-lime-400/60 shadow-[0_0_80px_rgba(163,230,53,0.25)] flex items-center justify-center"
                         >
 
                             <div
-                                class="w-4 h-4 rounded-full bg-lime-400 shadow-[0_0_30px_rgba(163,230,53,0.8)]"
+                                class="w-5 h-5 rounded-full bg-lime-400 shadow-[0_0_35px_rgba(163,230,53,1)]"
                             ></div>
 
                         </div>
 
-                        <div class="relative z-10 grid grid-cols-2 gap-5">
 
+                        <div class="relative z-10 grid grid-cols-2 gap-5 md:gap-6">
+
+                            <!-- DNA -->
                             <button
                                 type="button"
                                 data-biology="DNA"
-                                class="biology-button w-32 h-32 md:w-36 md:h-36 rounded-3xl border border-lime-400/40 bg-lime-400 text-black transition-all duration-500 hover:scale-105"
+                                class="biology-button w-32 h-32 md:w-40 md:h-40 rounded-3xl border-2 border-lime-400 bg-lime-400 text-black transition-all duration-500 hover:scale-105 shadow-[0_0_45px_rgba(163,230,53,0.3)]"
                             >
-                                <span class="block font-[Space_Grotesk] text-2xl">
+
+                                <span
+                                    class="block font-[Space_Grotesk] text-3xl md:text-4xl font-bold"
+                                >
                                     DNA
                                 </span>
 
-                                <span class="text-xs opacity-60">
+                                <span class="text-sm font-medium opacity-80">
                                     Information
                                 </span>
+
                             </button>
 
+
+                            <!-- GENE -->
                             <button
                                 type="button"
                                 data-biology="GENE"
-                                class="biology-button w-32 h-32 md:w-36 md:h-36 rounded-3xl border border-white/15 bg-white/5 text-white transition-all duration-500 hover:bg-white hover:text-black hover:scale-105"
+                                class="biology-button w-32 h-32 md:w-40 md:h-40 rounded-3xl border-2 border-lime-400/50 bg-[#182019] text-white transition-all duration-500 hover:bg-lime-400 hover:text-black hover:scale-105 shadow-[0_0_35px_rgba(163,230,53,0.12)]"
                             >
-                                <span class="block font-[Space_Grotesk] text-2xl">
+
+                                <span
+                                    class="block font-[Space_Grotesk] text-3xl md:text-4xl font-bold"
+                                >
                                     GENE
                                 </span>
 
-                                <span class="text-xs opacity-50">
+                                <span class="text-sm font-medium text-white/75">
                                     Blueprint
                                 </span>
+
                             </button>
 
+
+                            <!-- PROTEIN -->
                             <button
                                 type="button"
                                 data-biology="PROTEIN"
-                                class="biology-button w-32 h-32 md:w-36 md:h-36 rounded-3xl border border-white/15 bg-white/5 text-white transition-all duration-500 hover:bg-white hover:text-black hover:scale-105"
+                                class="biology-button w-32 h-32 md:w-40 md:h-40 rounded-3xl border-2 border-lime-400/50 bg-[#182019] text-white transition-all duration-500 hover:bg-lime-400 hover:text-black hover:scale-105 shadow-[0_0_35px_rgba(163,230,53,0.12)]"
                             >
-                                <span class="block font-[Space_Grotesk] text-2xl">
+
+                                <span
+                                    class="block font-[Space_Grotesk] text-2xl md:text-3xl font-bold"
+                                >
                                     PROTEIN
                                 </span>
 
-                                <span class="text-xs opacity-50">
+                                <span class="text-sm font-medium text-white/75">
                                     Function
                                 </span>
+
                             </button>
 
+
+                            <!-- CELL -->
                             <button
                                 type="button"
                                 data-biology="CELL"
-                                class="biology-button w-32 h-32 md:w-36 md:h-36 rounded-3xl border border-white/15 bg-white/5 text-white transition-all duration-500 hover:bg-white hover:text-black hover:scale-105"
+                                class="biology-button w-32 h-32 md:w-40 md:h-40 rounded-3xl border-2 border-lime-400/50 bg-[#182019] text-white transition-all duration-500 hover:bg-lime-400 hover:text-black hover:scale-105 shadow-[0_0_35px_rgba(163,230,53,0.12)]"
                             >
-                                <span class="block font-[Space_Grotesk] text-2xl">
+
+                                <span
+                                    class="block font-[Space_Grotesk] text-3xl md:text-4xl font-bold"
+                                >
                                     CELL
                                 </span>
 
-                                <span class="text-xs opacity-50">
+                                <span class="text-sm font-medium text-white/75">
                                     System
                                 </span>
+
                             </button>
 
                         </div>
@@ -935,38 +1027,51 @@
 
         </section>
 
+
+        <!-- CONTACT -->
         <section
             id="contact"
-            class="relative bg-lime-400 text-black py-32 md:py-48 overflow-hidden"
+            class="relative bg-lime-400 text-black py-40 md:py-56 overflow-hidden"
         >
 
-            <div class="max-w-[1440px] mx-auto px-6 lg:px-10 relative z-10">
+            <div
+                class="max-w-[1440px] mx-auto px-6 lg:px-10 relative z-10"
+            >
 
-                <p class="text-xs uppercase tracking-[0.3em] text-black/50">
+                <p
+                    class="text-base md:text-lg font-bold uppercase tracking-[0.3em] text-black/65"
+                >
                     Start the conversation
                 </p>
 
+
                 <h2
-                    class="font-[Space_Grotesk] text-6xl md:text-8xl lg:text-[9vw] leading-[0.85] tracking-[-0.06em] max-w-6xl mt-8"
+                    class="font-[Space_Grotesk] text-8xl md:text-9xl lg:text-[10vw] leading-[0.82] tracking-[-0.065em] font-bold max-w-7xl mt-10"
                 >
                     The next
+                    <br>
                     breakthrough
+                    <br>
                     starts with
+                    <br>
                     a question.
                 </h2>
 
+
                 <a
                     href="mailto:hello@nexorabio.com"
-                    class="inline-flex items-center gap-5 mt-12 bg-black text-white px-7 py-5 rounded-full hover:scale-105 transition duration-300"
+                    class="inline-flex items-center gap-5 mt-14 bg-black text-white px-7 py-5 rounded-full hover:scale-105 transition duration-300 font-semibold"
                 >
                     Get in touch
 
                     <span class="text-lime-400">
                         ↗
                     </span>
+
                 </a>
 
             </div>
+
 
             <div
                 class="absolute -right-32 -bottom-32 w-[500px] h-[500px] border border-black/10 rounded-full"
@@ -980,6 +1085,8 @@
 
     </main>
 
+
+    <!-- FOOTER -->
     <footer class="bg-[#050505] text-white py-12">
 
         <div class="max-w-[1440px] mx-auto px-6 lg:px-10">
@@ -989,10 +1096,13 @@
                 <div>
 
                     <p class="font-[Space_Grotesk] text-xl font-semibold">
+
                         NEXORA
+
                         <span class="text-lime-400">
                             BIO
                         </span>
+
                     </p>
 
                     <p class="mt-4 text-sm text-white/30 max-w-xs">
@@ -1002,27 +1112,41 @@
 
                 </div>
 
+
                 <div class="flex flex-wrap gap-6 text-sm text-white/40">
 
-                    <a href="#innovation" class="hover:text-white transition">
+                    <a
+                        href="#innovation"
+                        class="hover:text-white transition"
+                    >
                         Innovation
                     </a>
 
-                    <a href="#research" class="hover:text-white transition">
+                    <a
+                        href="#research"
+                        class="hover:text-white transition"
+                    >
                         Research
                     </a>
 
-                    <a href="#capabilities" class="hover:text-white transition">
+                    <a
+                        href="#capabilities"
+                        class="hover:text-white transition"
+                    >
                         Capabilities
                     </a>
 
-                    <a href="#impact" class="hover:text-white transition">
+                    <a
+                        href="#impact"
+                        class="hover:text-white transition"
+                    >
                         Impact
                     </a>
 
                 </div>
 
             </div>
+
 
             <div class="border-t border-white/10 mt-12 pt-6">
 
@@ -1035,6 +1159,7 @@
         </div>
 
     </footer>
+
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 

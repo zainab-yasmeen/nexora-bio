@@ -1,41 +1,11 @@
 document.addEventListener("DOMContentLoaded", () => {
     gsap.registerPlugin(ScrollTrigger);
 
-    const header = document.querySelector("header");
-    const desktopLinks = document.querySelectorAll("header nav a");
     const mobileMenuButton = document.getElementById("mobile-menu-button");
     const mobileMenu = document.getElementById("mobile-menu");
     const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
 
     let menuOpen = false;
-
-    function updateHeader() {
-        const scrolled = window.scrollY > 50;
-
-        gsap.to(header, {
-            backgroundColor: scrolled ? "#050505" : "transparent",
-            borderBottom: scrolled
-                ? "1px solid rgba(255,255,255,0.08)"
-                : "1px solid transparent",
-            duration: 0.3,
-            ease: "power2.out"
-        });
-
-        desktopLinks.forEach((link) => {
-            if (link.href.includes("#hero")) return;
-
-            gsap.to(link, {
-                color: scrolled
-                    ? "rgba(255,255,255,0.8)"
-                    : "rgba(255,255,255,0.5)",
-                duration: 0.3,
-                ease: "power2.out"
-            });
-        });
-    }
-
-    updateHeader();
-    window.addEventListener("scroll", updateHeader);
 
     const menuTimeline = gsap.timeline({ paused: true });
 
@@ -153,7 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.querySelectorAll("section").forEach((section) => {
         const elements = section.querySelectorAll(
-            "h2, h3, p, article, strong, .biology-button"
+            "h2, h3, p, article, strong"
         );
 
         if (!elements.length) return;
@@ -186,7 +156,9 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    document.querySelectorAll("#impact strong").forEach((stat) => {
+    const statistics = document.querySelectorAll("#impact strong");
+
+    statistics.forEach((stat) => {
         const original = stat.textContent.trim();
         const number = parseFloat(original.replace(/[^\d.]/g, ""));
 
@@ -249,47 +221,56 @@ document.addEventListener("DOMContentLoaded", () => {
 
             button.classList.toggle("bg-lime-400", active);
             button.classList.toggle("text-black", active);
-            button.classList.toggle("border-lime-400/40", active);
-            button.classList.toggle("bg-white/5", !active);
+            button.classList.toggle("border-lime-400", active);
+
+            button.classList.toggle("bg-[#182019]", !active);
             button.classList.toggle("text-white", !active);
-            button.classList.toggle("border-white/15", !active);
+            button.classList.toggle("border-lime-400/50", !active);
         });
 
-        gsap.to([biologyCategory, biologyName, biologyDetail], {
-            opacity: 0,
-            y: 10,
-            duration: 0.2,
-            stagger: 0.03,
-            onComplete: () => {
-                biologyCategory.textContent = data.category;
-                biologyName.textContent = data.name;
-                biologyDetail.textContent = data.detail;
-
-                gsap.to([biologyCategory, biologyName, biologyDetail], {
-                    opacity: 1,
-                    y: 0,
-                    duration: 0.4,
-                    stagger: 0.05,
-                    ease: "power2.out"
-                });
-            }
-        });
-
-        gsap.fromTo(
-            biologyCenter,
+        gsap.to(
+            [biologyCategory, biologyName, biologyDetail],
             {
-                scale: 0.7,
-                opacity: 0.3
-            },
-            {
-                scale: 1.15,
-                opacity: 1,
-                duration: 0.5,
-                yoyo: true,
-                repeat: 1,
-                ease: "power2.out"
+                opacity: 0,
+                y: 10,
+                duration: 0.2,
+                stagger: 0.03,
+                onComplete: () => {
+                    biologyCategory.textContent = data.category;
+                    biologyName.textContent = data.name;
+                    biologyDetail.textContent = data.detail;
+
+                    gsap.to(
+                        [biologyCategory, biologyName, biologyDetail],
+                        {
+                            opacity: 1,
+                            y: 0,
+                            duration: 0.4,
+                            stagger: 0.05,
+                            ease: "power2.out"
+                        }
+                    );
+                }
             }
         );
+
+        if (biologyCenter) {
+            gsap.fromTo(
+                biologyCenter,
+                {
+                    scale: 0.7,
+                    opacity: 0.3
+                },
+                {
+                    scale: 1.15,
+                    opacity: 1,
+                    duration: 0.5,
+                    yoyo: true,
+                    repeat: 1,
+                    ease: "power2.out"
+                }
+            );
+        }
     }
 
     biologyButtons.forEach((button) => {
@@ -324,6 +305,15 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    document.querySelectorAll("a, button").forEach((element) => {
+        element.addEventListener("mouseenter", () => {
+            gsap.to(element, {
+                duration: 0.2,
+                ease: "power2.out"
+            });
+        });
+    });
+
     gsap.from("#contact h2", {
         opacity: 0,
         y: 60,
@@ -338,5 +328,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     window.addEventListener("resize", () => {
         ScrollTrigger.refresh();
+    });
+
+    gsap.set(".biology-button", {
+        opacity: 1,
+        visibility: "visible"
     });
 });
